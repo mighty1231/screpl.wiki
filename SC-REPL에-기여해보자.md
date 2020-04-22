@@ -11,13 +11,13 @@
 * git으로 자신의 로컬PC로 저장소를 옮긴다.
 
 ```
-git clone https://github.com/YOUR_ID/SC-REPL
+$ git clone https://github.com/YOUR_ID/SC-REPL
 ```
 
 * 리모트 저장소 `upstream`을 추가한다.
 
 ```
-git add remote upstream https://github.com/mighty1231/screpl
+$ git add remote upstream https://github.com/mighty1231/screpl
 ```
 
 ## 개발하기
@@ -30,25 +30,27 @@ git add remote upstream https://github.com/mighty1231/screpl
 * upstream branch로 부터 작업 branch를 생성한다. 자신의 작업 branch 이름은 개발하려는 기능에 맞게 지으면 좋다.
 
 ```
-git checkout -b my_branch_name --track upstream/develop
+$ git checkout -b my_branch_name --track upstream/develop
 ```
 
 * 나만의 코딩을 한다. :hammer:
 ```
-git status
-git add file1 file2
-git commit -m "some commit message"
+(my_branch)$ git status
+(my_branch)$ git add file1 file2
+(my_branch)$ git commit -m "some commit message"
 ```
+
+## Pull Request 진행하기
 
 * 오랜시간이 흐른 뒤 `upstream` 에 변화가 있을 수 있으니 pull한다
 
 ```
-git pull --rebase upstream/develop
+(my_branch)$ git pull --rebase upstream/develop
 ```
 
 * 당신의 github 저장소에 push 한다
 ```
-git push origin my_branch_name
+(my_branch)$ git push origin my_branch_name
 ```
 
 * 자신의 github에 들어가, `origin/my_branch_name`을 `upstream/develop`에 merge하는 Pull Request를 진행한다
