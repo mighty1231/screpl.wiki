@@ -63,13 +63,16 @@ screpl
 │   │   │
 │   │   │    (supports logger.py)
 │   │   └── iocheck.py (= decorator.py)
+│   │
 │   ├── utils (utility functions)
 │   │   ├── conststring.py (ConstString, EPDConstString)
 │   │   ├── debug.py (f_raiseError, f_raiseWarning)
 │   │   ├── keycode.py (getKeyCode)
 │   │   └── string.py (f_strlen, f_strcmp_ptrepd)
+│   │
 │   └── resources (more starcraft-ic things, needs much volume)
 │       ├── encoder (argEncNumber, argEnc##)
 │       └── table (starcraft things..)
+│
 └── apps (more app-like applications)
 ```
