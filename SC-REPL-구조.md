@@ -23,6 +23,7 @@ Application은 기본 함수를 정의해야하며, 새로 정의하지 않을 �
 * `onInit`은 처음 실행시 실행됩니다. 자신의 멤버를 초기화할 수 있습니다.
 * `onDestruct`은 해당 app이 파괴될 경우 실행됩니다.
 * `onChat`은 superuser가 채팅을 할 시 해당 채팅의 시작점을 인자로 받아 실행합니다.
+
        새로 정의하지 않을 경우 `AppCommand` 목록을 살펴본 후 맞는 `AppCommand`가 있다면 실행합니다.
 * `loop`은 해당 app이 foreground에 있는 동안 매 번 실행됩니다.
 * `print`는 특정 요청받았을 시, `EUDByteRW` 객체를 인자로 받아 자신의 Text UI를 적어주어야 합니다.
