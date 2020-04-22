@@ -41,7 +41,7 @@ onResume - onInit - onChat - loop - onDestruct
 ## Directory structure
 
 ```bash
-ㄴrepl
+screpl
 ├── repl
 │   ├── core
 │   │   │    (very basic objects)
