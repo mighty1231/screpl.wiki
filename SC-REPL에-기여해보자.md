@@ -21,7 +21,7 @@ $ git add remote upstream https://github.com/mighty1231/screpl
 ## 개발하기
 * 자신이 개발하고자 하는 branch를 찾는다. 일반적으로 develop branch에서 개발하는 것을 권장한다.
 
-> 특정 기능들은 `feature-` 접두가 붙은 branch에서 개발중이며 해당 기능 관련 개발은 그에 맞게 branch를 설정하기를 바란다.
+> 특정 기능들은 `feature-` 접두가 붙은 branch에서 개발중이며 해당 기능 관련 개발은 그에 맞게 branch를 설정해주기를 부탁한다.
 
 > 2020.04.22 현재 locedit 및 logger 가 개발중에 있다. `git branch` 를 활용하여 branch 목록을 살펴볼 수 있다.
 
@@ -40,7 +40,7 @@ $ git checkout -b my_branch_name --track upstream/develop
 
 ## Pull Request 진행하기
 
-* 오랜시간이 흐른 뒤 `upstream` 에 변화가 있을 수 있으니 pull한다
+* 오랜시간이 흐른 뒤 `upstream` 에 변화가 있을 수 있으니 pull 한다.
 
 ```
 (my_branch)$ git pull --rebase upstream/develop
