@@ -4,12 +4,12 @@
 
 ![fork](https://user-images.githubusercontent.com/10972723/79954481-57328900-84b8-11ea-9fa1-1a5d957c8563.PNG)
 
-다음과 같은 URL로 저장소가 생긴다 https://github.com/YOUR_ID/SC-REPL
+다음과 같은 URL로 저장소가 생긴다 https://github.com/YOUR_ID/screpl
 
 * git으로 자신의 로컬PC로 저장소를 옮긴다.
 
 ```
-$ git clone https://github.com/YOUR_ID/SC-REPL
+$ git clone https://github.com/YOUR_ID/screpl
 ```
 
 * 리모트 저장소 `upstream`을 추가한다.
