@@ -28,7 +28,7 @@ $ git add remote upstream https://github.com/mighty1231/screpl
 * upstream branch로 부터 작업 branch를 생성한다. 자신의 작업 branch 이름은 개발하려는 기능에 맞게 지으면 좋다.
 
 ```
-$ git checkout -b my_branch_name --track upstream/develop
+$ git checkout -b my_branch --track upstream/develop
 ```
 
 * 나만의 코딩을 한다. :hammer:
