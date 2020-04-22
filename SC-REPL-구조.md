@@ -52,18 +52,18 @@ screpl
 │   │   ├── eudbyterw.py (EUDByteRW)
 │   │   │    
 │   │   │    (app base)
-│   │   ├── appmanager.py (AppManager)
+│   │   ├── appmanager.py (AppManager, getAppManager)
 │   │   ├── application.py (Application)
 │   │   ├── appcommand.py (AppCommand)
 │   │   ├── appmethod.py (AppMethod)
 │   │   │
 │   │   │    (basic apps)
-│   │   ├── repl.py (REPL: Application)
-│   │   ├── logger.py (Logger: Application)
+│   │   ├── repl.py (REPL: Application) (functions: REPL.addCommand...)
+│   │   ├── logger.py (Logger: Application) (functions: Logger.format...)
 │   │   ├── static.py (StaticApp: Application)
 │   │   │
 │   │   │    (supports logger.py)
-│   │   └── iocheck.py (= decorator.py)
+│   │   └── iocheck.py (= decorator.py) (IOCheck)
 │   │
 │   ├── utils (utility functions)
 │   │   ├── conststring.py (ConstString, EPDConstString)
