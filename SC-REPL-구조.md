@@ -23,11 +23,11 @@ AppManager는 `loop()`에서 다음 규칙에 따라 Application을 관리합니
 Application은 기본 함수를 정의할 수 있으며, 정의하지 않은 경우 부모 class의 함수를 overriding 합니다.
 * `onInit`은 처음 실행시 실행됩니다. 자신의 멤버를 초기화할 수 있습니다.
 * `onDestruct`은 해당 app이 파괴될 경우 실행됩니다.
-* `onChat`은 superuser가 채팅을 할 시 해당 채팅의 시작점을 인자로 받아 실행합니다.
+* `onChat`은 superuser가 채팅을 할 시 해당 채팅의 시작점을 인자로 받아 실행됩니다.
 
-       새로 정의하지 않을 경우 AppCommand 목록을 살펴본 후 적합한 AppCommand가 있다면 실행합니다.
+       새로 정의하지 않을 경우 AppCommand 목록을 살펴본 후 적합한 AppCommand가 있다면 실행됩니다.
 * `loop`은 해당 app이 foreground에 있는 동안 매 번 실행됩니다.
-* `print`는 특정 요청받았을 시, `EUDByteRW` 객체를 인자로 받아 자신의 Text UI를 적어주어야 합니다.
+* `print`는 해당 프레임에서 다른 함수가 `requestUpdate`를 요청하였을시 실행되며, `EUDByteRW` 객체를 인자로 받아 자신의 Text UI를 채워넣어야합니다.
 * `onResume`은 해당 app이 다른 app을 호출하였고, 그 호출한 app이 죽을 경우 한 번 실행됩니다.
 
 ### Order
@@ -58,7 +58,7 @@ screpl
 │   │   ├── appcommand.py (AppCommand)
 │   │   ├── appmethod.py (AppMethod)
 │   │   │
-│   │   │    (basic apps)
+│   │   │    (basic Application)
 │   │   ├── repl.py (REPL: Application) (functions: REPL.addCommand...)
 │   │   ├── logger.py (Logger: Application) (functions: Logger.format...)
 │   │   ├── static.py (StaticApp: Application)
