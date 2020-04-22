@@ -5,7 +5,7 @@ AppManager는 자신의 loop을 돌며 다음 규칙에 따라 Application을 �
 * stack 공간에 app instance 가 하나 이상 쌓여있습니다.
 * stack의 가장 아래에는 항상 REPL app이 있습니다.
 * stack의 가장 위에 있는 app instance가 foreground app이 됩니다.
-* foreground app 은 자신의 loop이 매번 실행됩니다.
+* foreground app 은 자신의 loop을 매번 실행하게 됩니다.
 
 ## Application
 
