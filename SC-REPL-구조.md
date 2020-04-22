@@ -11,15 +11,16 @@ AppManager는 `loop()`에서 다음 규칙에 따라 Application을 관리합니
 
 ## Application
 
-* 다른 app에서 `startApplication()`을 호출하여 새로운 instance를 만들어낼 수 있습니다.
-* foreground에 있는 동안 해당 app의 함수가 실행됩니다.
+* 다른 app에서 `getAppManager().startApplication()`을 호출하여 새로운 instance를 만들어낼 수 있습니다.
+* 만들어진 instance는 manager의 stack 최상단에 놓이게 됩니다.
+* foreground에 있는 동안 해당 app의 여러 함수가 실행됩니다.
 * 만약 또 다른 app을 실행할 경우 foreground에서 가려진 동안 모든 함수 실행을 멈춥니다.
 
        ⚠️ instance 가 사라지는 것은 아닙니다. 실행한 app들이 죽고 자신이 다시 foreground가 된다면 다시 복구됩니다.
 
 ## Application loop
 
-Application은 기본 함수를 정의해야하며, 새로 정의하지 않을 경우 부모 class의 함수로 설정됩니다.
+Application은 기본 함수를 정의할 수 있으며, 정의하지 않은 경우 부모 class의 함수를 overriding 합니다.
 * `onInit`은 처음 실행시 실행됩니다. 자신의 멤버를 초기화할 수 있습니다.
 * `onDestruct`은 해당 app이 파괴될 경우 실행됩니다.
 * `onChat`은 superuser가 채팅을 할 시 해당 채팅의 시작점을 인자로 받아 실행합니다.
