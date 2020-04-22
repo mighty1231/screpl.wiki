@@ -16,7 +16,7 @@ AppManager는 `loop()`에서 다음 규칙에 따라 Application을 관리합니
 * foreground에 있는 동안 해당 app의 여러 함수가 실행됩니다.
 * 만약 또 다른 app을 실행할 경우 foreground에서 가려진 동안 모든 함수 실행을 멈춥니다.
 
-       ⚠️ instance 가 사라지는 것은 아닙니다. 실행한 app들이 죽고 자신이 다시 foreground가 된다면 다시 복구됩니다.
+       ⚠️ instance 가 사라지는 것은 아닙니다. 실행한 app들이 죽고 자신이 다시 foreground가 된다면 복구됩니다.
 
 ## Application loop
 
