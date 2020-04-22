@@ -51,5 +51,5 @@ $ git checkout -b my_branch --track upstream/develop
 (my_branch)$ git push origin my_branch_name
 ```
 
-* 자신의 github에 들어가, `origin/my_branch_name`을 `upstream/develop`에 merge하는 Pull Request를 진행한다
+* 자신의 github에 들어가, `origin/my_branch_name`을 `upstream/develop`에 merge하는 pull request를 진행한다
 
