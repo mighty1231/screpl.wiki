@@ -9,7 +9,7 @@ AppManager는 자신의 loop을 돌며 다음 규칙에 따라 Application을 �
 
 ## Application
 
-* 다른 app에서 startApplication을 호출하여 stack 위에 놓여지며 초기화를 진행합니다.
+* 다른 app에서 startApplication을 호출하여 새로운 instance를 만들어낼 수 있습니다.
 * 자신이 foreground가 된다면 설정해둔 method가 실행됩니다.
 * 만약 또 다른 app을 실행할 경우 foreground에서 가려진 동안 모든 함수 실행을 멈춥니다.
 > 그 동안 instance 내부 member는 그대로 유지됩니다.
