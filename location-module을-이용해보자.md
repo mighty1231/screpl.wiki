@@ -16,7 +16,7 @@ SC-REPL의 내장된 module 중 하나인 location module은 인게임에서 loc
 ## LocationEditorApp
 특정 location의 세부사항을 수정할 수 있다.
 
-* `G`키를 꾹 누르는 동안 grab 모드가 되어 로케이션을 옮길 수 있다.
+* `H`키를 꾹 누르는 동안 grab 모드가 되어 로케이션을 옮길 수 있다.
 * 프레임 사이 `MoveLocation`등으로 해당 location 위치가 수정되었을 경우 grab 모드는 즉시 해제된다.
 * `ESC`키를 눌러 끈다
 
