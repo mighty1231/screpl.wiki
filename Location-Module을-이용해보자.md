@@ -3,7 +3,7 @@
 SC-REPL의 내장된 module 중 하나인 location module은 인게임에서 location 관련 디버깅을 도와준다.
 
 ## 진입점
-* REPL 창에서 `location()` 을 입력하면 LocationManager가 실행된다.
+* REPL 창에서 `location()` 을 입력하면 LocationManagerApp이 실행된다.
 
 ## LocationManagerApp
 여러 location을 살펴볼 수 있다.
