@@ -11,12 +11,14 @@ SC-REPL의 내장된 module 중 하나인 location module은 인게임에서 loc
 * `F7`, `F8` 키를 통해 location을 포커싱한다.
 * `toggle_cv()`커맨드를 통해 포커싱한 location으로 화면이 움직이는 옵션을 켜거나 끌 수 있다.
 * `E`키를 누르면 포커싱된 location을 기준으로 하여 LocationEditorApp을 실행할 수 있다.
+* `ESC`키를 눌러 끈다
 
 ## LocationEditorApp
 특정 location의 세부사항을 수정할 수 있다.
 
 * `G`키를 꾹 누르는 동안 grab 모드가 되어 로케이션을 옮길 수 있다.
 * 프레임 사이 `MoveLocation`등으로 해당 location 위치가 수정되었을 경우 grab 모드는 즉시 해제된다.
+* `ESC`키를 눌러 끈다
 
 ## 참고
 * :warning: 현재는 멀티게임에 적용할 수 없다. 자신만 방이 갈라지게 된다.
