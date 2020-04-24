@@ -1,5 +1,5 @@
 # Superuser
-SC-REPL을 본격적으로 이용할 수 있는 유저를 뜻합니다. 맵 제작자는 자신을 superuser로 설정하십시오.
+인게임 내에서 SC-REPL을 작동시킬 수 있는 유저를 뜻합니다. 맵 제작자는 자신을 superuser로 설정하십시오.
 
 * superuser는 채팅을 통해 command를 입력할 수 있습니다. 반면 다른 유저의 채팅창을 통한 입력은 아무 효과를 보지 못합니다.
 * superuser는 SC-REPL의 Text UI를 볼 수 있습니다. 반면 다른 유저는 볼 수 없습니다.
