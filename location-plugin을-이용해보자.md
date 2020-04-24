@@ -1,6 +1,6 @@
-# Location Module
+# Location Plugin
 
-SC-REPL의 내장된 module 중 하나인 location module은 인게임에서 location 관련 디버깅을 도와준다.
+Location plugin은 인게임에서 location 관련 디버깅을 도와준다. LocationManagerApp 과 LocationEditorApp 두 app으로 구성되어있다.
 
 ## 진입점
 * REPL 창에서 `location()` 을 입력하면 LocationManagerApp이 실행된다.
@@ -21,7 +21,7 @@ SC-REPL의 내장된 module 중 하나인 location module은 인게임에서 loc
 * `ESC`키를 눌러 끈다
 
 ## 참고
-* :warning: 현재는 멀티게임에 적용할 수 없다. 자신만 방이 갈라지게 된다.
+* :warning: 현재는 멀티게임에 적용할 수 없다. superuser만 방이 갈라지게 된다.
 
        Scanner Sweep을 생성하는 것으로 location의 위치를 표현한다.
        비공유자원인 키인식을 통하여 공유자원의 값을 바꾸므로 방이 갈라지게된다.
