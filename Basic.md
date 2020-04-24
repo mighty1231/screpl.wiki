@@ -44,32 +44,29 @@ onResume - onInit - onChat - loop - onDestruct
 ## Directory structure
 
 ```bash
-screpl
+SC-REPL
 ├── repl
-│   ├── core
-│   │   │    (very basic objects)
+│   ├── base
 │   │   ├── referencetable.py (ReferenceTable)
 │   │   ├── pool.py (DbPool, VarPool)
 │   │   ├── encoder.py (ReadName, ReadNumber, ReadString)
-│   │   ├── eudbyterw.py (EUDByteRW)
-│   │   │    
-│   │   │    (app base)
+│   │   └── eudbyterw.py (EUDByteRW)
+│   │    
+│   ├── core
 │   │   ├── appmanager.py (AppManager, getAppManager)
 │   │   ├── application.py (Application)
 │   │   ├── appcommand.py (AppCommand)
-│   │   ├── appmethod.py (AppMethod)
-│   │   │
-│   │   │    (basic Application)
-│   │   ├── repl.py (REPL: Application) (functions: REPL.addCommand...)
-│   │   ├── logger.py (Logger: Application) (functions: Logger.format...)
-│   │   ├── static.py (StaticApp: Application)
-│   │   ├── scroll.py (ScrollApp: Application)
-│   │   │
-│   │   │    (supports logger.py)
-│   │   └── iocheck.py (= decorator.py) (IOCheck)
+│   │   └── appmethod.py (AppMethod)
+│   │
+│   ├── apps
+│   │   ├── repl.py (Application: REPL) (functions: REPL.addCommand...)
+│   │   ├── logger.py (Application: Logger) (functions: Logger.format...)
+│   │   ├── static.py (Application: StaticApp)
+│   │   ├── scroll.py (Application: ScrollApp)
+│   │   └── iocheck.py (supports Logger) (function: IOCheck)
 │   │
 │   ├── utils (utility functions)
-│   │   ├── conststring.py (ConstString, EPDConstString)
+│   │   ├── conststring.py (EPDConstString)
 │   │   ├── debug.py (f_raiseError, f_raiseWarning)
 │   │   ├── keycode.py (getKeyCode)
 │   │   └── string.py (f_strlen, f_strcmp_ptrepd)
@@ -78,5 +75,5 @@ screpl
 │       ├── encoder (argEncNumber, argEnc##)
 │       └── table (starcraft things..)
 │
-└── apps (more app-like applications)
+└── plugins (plugins)
 ```
