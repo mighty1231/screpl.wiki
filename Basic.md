@@ -56,7 +56,8 @@ SC-REPL
 │   │   ├── appmanager.py (AppManager, getAppManager)
 │   │   ├── application.py (Application)
 │   │   ├── appcommand.py (AppCommand)
-│   │   └── appmethod.py (AppMethod)
+│   │   ├── appmethod.py (AppMethod)
+│   │   └── bridge.py (bridge_init, bridge_loop)
 │   │
 │   ├── apps
 │   │   ├── repl.py (Application: REPL) (functions: REPL.addCommand...)
