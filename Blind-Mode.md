@@ -14,4 +14,4 @@ SC-REPL의 모든 text UI를 SC-REPL Bridge Client로 넘기는 mode이다.
 ![blind mode](https://user-images.githubusercontent.com/10972723/80367070-60ab5f00-88c5-11ea-9793-eaae8106d193.PNG)
 
 ## 참고
-* `blind mode`가 활성화된다면 text UI만 모두 넘어갈 뿐, 커맨드 입력이 인게임에서 불가능한 것은 아니다.
+* `blind mode`가 활성화된다면 text UI만 모두 넘어갈 뿐, 인게임에서 커맨드 입력은 여전히 가능하다.
