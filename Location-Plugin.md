@@ -26,8 +26,8 @@ Location plugin은 인게임에서 location 관련 디버깅을 도와준다. Lo
 * `ESC`키를 눌러 끈다
 
 **AppCommand**
-* `setSizeX(x)`, `setSizeY(y)`: 각각 로케이션의 X, Y 크기를 수정한다.
-* `setFlag(flag)`: 로케이션의 플래그 값을 `flag`로 수정한다.
+* `setSizeX(x:number)`, `setSizeY(y:number)`: 각각 로케이션의 X, Y 크기를 수정한다.
+* `setFlag(flag:number)`: 로케이션의 플래그 값을 `flag`로 수정한다.
 
 ## 참고
 * :warning: 현재는 멀티게임에 적용할 수 없다. superuser만 방이 갈라지게 된다.
