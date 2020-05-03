@@ -3,6 +3,7 @@ SC-REPL BoundEditor Plugin 은 게임 내에서 폭탄피하기를 만들고 직
 
 ## 준비물
 * SCMDraft2 EUD 지원버전(trigedit에서 MemoryAddr를 지원하는 버전)
+    마지막 추출단계에서 eud터보기능을 쓰지 않을 것이라면, eud를 지원하는 버전일 필요는 없다.
 
 ## 바탕이 될 빈 맵 만들기
 
