@@ -9,6 +9,7 @@ SC-REPL BoundEditor Plugin 은 게임 내에서 폭탄피하기를 만들고 직
 * SC-REPL은 인게임에서 폭탄 및 딜레이는 자유로이 조정할 수 있다. 로케이션은 조작이 가능하긴 하지만 조금 불편할 수 있으며 지형은 조작이 불가능하다. 지형과 로케이션을 미리 손봐둔다.
 * SCMDraft2를 이용하여 스타트 로케이션을 설치한다.
 * 세력설정에서는 다음처럼 Random Start Location을 해제하고, 혼자서 플레이할 수 있게끔 컴퓨터 둘을 추가해둔다.
+
     <img src="https://user-images.githubusercontent.com/10972723/80910515-dbafc200-8d6a-11ea-9fe9-71708b83583a.PNG" width="50%">
 
 ## SC-REPL 설정하고 실행하기
@@ -37,6 +38,7 @@ Press DELETE key to remove selected units
 * `ctrl`키와 조합하여 다른 앱을 작동시킬 수 있다.
 * `maphack()`을 입력시 맵 전역에 Map Revealer를 설치한다.
 * 게임 내에서 방해가 되는 물체를 클릭 후 `delete`키를 이용하여 삭제할 수 있다.
+* manager 앱을 esc를 눌러 껐다가 켜도 여러분의 패턴은 사라지지 않는다.
 
 ### Option
 세부 옵션을 조정할 수 있는 앱이다.
@@ -79,11 +81,12 @@ Bound Editor Test Mode
 Press 'R' to reset, press 'ESC' to end test
 Timer = 1
 Observed trigger delay = 1
-Set trigger delay mode (T):
+Set trigger delay mode (T): eudturbo turbo no turbo
 ```
 * 시작지점으로 설정된 로케이션에 유저의 유닛을 계속 생성한다.
 * R키를 눌러 패턴 처음으로 돌아갈 수 있다.
 * 트리거 딜레이를 게임내에서 조정할 수 있는데, 다른 환경에 따라 해당 설정이 적용되지 않는 경우가 있다. 예를들어 맵에 미리 터보트리거를 삽입한 경우이다.
+* REPL 메인화면으로 돌아가 `delay` 명령을 통해서도 딜레이 조정이 가능하다.
 
 ### Exporter
 Bridge Client에게 만든 트리거를 송신하는 앱이다.
