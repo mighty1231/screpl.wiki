@@ -2,11 +2,11 @@
 SC-REPL BoundEditor Plugin 은 게임 내에서 폭탄피하기를 만들고 직접 테스트해보고, Bridge Client와 조합하여 트리거까지 뽑아내 맵 완성까지 보조하는 플러그인이다.
 
 ## 준비물
-* SCMDraft2 EUD 지원버전(trigedit에서 MemoryAddr를 지원하는 버전)
-    마지막 추출단계에서 eud터보기능을 쓰지 않을 것이라면, eud를 지원하는 버전일 필요는 없다.
+* SCMDraft2 EUD 지원버전(trigedit에서 MemoryAddr를 지원하는 버전).
+    * 마지막 추출단계에서 eud터보기능을 쓰지 않을 것이라면, eud를 지원하는 버전일 필요는 없다.
 
 ## 바탕이 될 빈 맵 만들기
-
+* 참고 [영상](https://youtu.be/2jkVFT1eK1M)
 * SC-REPL은 인게임에서 폭탄 및 딜레이는 자유로이 조정할 수 있다. 로케이션은 조작이 가능하긴 하지만 조금 불편할 수 있으며 지형은 조작이 불가능하다. 지형과 로케이션을 미리 손봐둔다.
 * SCMDraft2를 이용하여 스타트 로케이션을 설치한다.
 * 세력설정에서는 다음처럼 Random Start Location을 해제하고, 혼자서 플레이할 수 있게끔 컴퓨터 둘을 추가해둔다.
@@ -14,14 +14,17 @@ SC-REPL BoundEditor Plugin 은 게임 내에서 폭탄피하기를 만들고 직
     <img src="https://user-images.githubusercontent.com/10972723/80910515-dbafc200-8d6a-11ea-9fe9-71708b83583a.PNG" width="50%">
 
 ## SC-REPL 설정하고 실행하기
+* 참고 [영상](https://youtu.be/z6-5QXkmf8I)
 * SC-REPL 설치하기
 * [edd 작성법](https://github.com/mighty1231/screpl/wiki/How-to-write-edd-file)을 참고하여 edd파일을 작성한다. `plugins` 옵션에 `boundedit`을 포함시키고, `bridge_mode: on` 옵션도 추가해준다.
 * euddraft으로 실행시킨다.
 
 ## 인게임에서 폭탄피하기 만들기
+* 참고 [영상1](https://youtu.be/gIZiUK0rrIE) [영상2](https://youtu.be/3fQ46-lp9Y8)
 * euddraft를 통해 변환된 맵을 게임에서 실행시킨다.
 * 바탕 맵에 터보트리거를 넣어두지 않았다면 채팅으로 `delay(0)`또는 `delay(1)`을 입력하여 터보트리거를 작동시킨다.
 * 채팅으로 `bound()`를 입력하여 BoundEditor Manager를 작동시킨다.
+* Pattern App을 이용하여 패턴을 만든다.
 
 ## App들
 BoundEditor plugin은 Manager, Option, Pattern, Detail, TestMode, Exporter 총 6개 앱으로 구성되어있다.
@@ -103,6 +106,7 @@ Press CTRL+Y to EXPORT
 * Wait트리거 형태의 폭탄피하기가 아닌, death값을 이용한 트리거를 생산한다.
 
 ## 트리거 추출하고 맵 완성시키기
+* 참고 [영상](https://youtu.be/QA8tfB5lng8)
 * SC-REPL 설정시 bridge mode를 켜두었다면 Exporter App을 게임 내에서 작동시킬 수 있다.
 * SC-REPL Bridge Client를 켜고, Exporter에서 `CTRL+Y`를 누른다.
 * 만들어낸 폭피를 특정 라운드로 한정시키고 싶다면, `// EXTRA_CONDITION` 부분을 텍스트 찾아 바꾸기 기능을 이용하여 해당 부분을 원하는 조건부로 교체하면 된다.
