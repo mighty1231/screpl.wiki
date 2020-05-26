@@ -7,9 +7,9 @@ euddraft project file, extension: .edd
 input: INPUT.scx
 output: OUTPUT.scx
 
-[prepl.py]
+[prepl]
 superuser: P1
-superuser_mode: playerNumber
+superuser_mode: playerID
 plugins:
 bridge_mode: off
 
@@ -20,14 +20,14 @@ freeze: 0
 
 # Options
 ## superuser
-* `P1`, `P2`, ..., `P8` if `superuser_mode:playerNumber`
-* id of superuser, (e.g. sixthMeat), if `superuser_mode:playerID`
+* `P1`, `P2`, ..., `P8` if `superuser_mode:playerID`
+* id of superuser, (e.g. sixthMeat), if `superuser_mode:playerName`
 ## superuser_mode
-* `playerNumber`
 * `playerID`
+* `playerName`
 ## plugins
-* `plugins.location`, etc.
+* `screpl.plugins.location`, etc.
 * You may load multiple plugins seperated with space
-    - `plugins.location plugins.memory plugins.unit`
+    - `plugins: screpl.plugins.location screpl.plugins.memory screpl.plugins.unit`
 ## bridge_mode
 * `off`, `on`, `blind`
